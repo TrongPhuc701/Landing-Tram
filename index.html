@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhang Trầm Hương 49K - Trầm Thủy Hương</title>
+    <meta name="description" content="Thanh lọc không gian, thư giãn tâm hồn với Nhang Trầm Hương nguyên bản. Hộp 60-65 cây chỉ 49k.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #c46c3b; 
+            --primary-hover: #a8582b;
+            --bg-light: #fdfbf7; 
+            --bg-dark: #3a2a22; 
+            --text-dark: #2c1e16;
+            --text-light: #f4ece6;
+            --border: #e6dace;
+            --success: #2e7d32;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            padding-bottom: 70px;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--text-dark);
+        }
+
+        p { font-size: 1.05rem; margin-bottom: 1rem; }
+
+        .container {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            background: #fff;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+            min-height: 100vh;
+        }
+
+        section { padding: 3rem 1.5rem; }
+
+        .dark-section { background-color: var(--bg-dark); color: #fff; }
+        .dark-section h1, .dark-section h2, .dark-section h3, .dark-section p, .dark-section div, .dark-section span { color: #fff !important; }
+        .dark-section .spec-item strong { color: var(--primary) !important; }
+
+        /* Nút CTA */
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 1rem;
+            background: var(--primary);
+            color: #fff;
+            text-align: center;
+            text-decoration: none;
+            font-size: 1.15rem;
+            font-weight: 600;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(196, 108, 59, 0.4);
+            transition: all 0.3s ease;
+            animation: pulse-shadow 2s infinite;
+        }
+
+        @keyframes pulse-shadow {
+            0% { box-shadow: 0 0 0 0 rgba(196, 108, 59, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(196, 108, 59, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(196, 108, 59, 0); }
+        }
+        .btn:hover { background: var(--primary-hover); transform: translateY(-2px); }
+
+        /* Hero */
+        .hero { text-align: center; padding-top: 4rem; padding-bottom: 4rem; background: linear-gradient(180deg, var(--bg-light) 0%, #fff 100%); }
+        .hero h1 { font-size: 2.2rem; line-height: 1.3; margin-bottom: 1rem; }
+        .hero span.price { color: var(--primary); font-weight: 700; font-size: 2.5rem; display: block; margin: 1rem 0; font-family: 'Inter', sans-serif; }
+        .hero-img-wrapper { margin: 2rem 0; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* Scarcity & Countdown */
+        .scarcity { font-size: 0.9rem; color: #d32f2f; font-weight: bold; text-align: center; margin-top: 10px; }
+        .countdown { display: flex; justify-content: center; gap: 10px; margin: 1rem 0; }
+        .countdown-item { background: var(--bg-dark); color: #fff; padding: 8px 12px; border-radius: 6px; font-weight: bold; font-size: 1.2rem; min-width: 55px; text-align: center; }
+        .countdown-label { font-size: 0.7rem; display: block; font-weight: normal; opacity: 0.8; }
+
+        /* General Styles */
+        .pain-points ul { list-style: none; }
+        .pain-points li { margin-bottom: 1.2rem; display: flex; align-items: flex-start; gap: 12px; background: #fff; padding: 1rem; border-radius: 8px; border: 1px solid var(--border); }
+        .solution h2 { font-size: 1.8rem; margin-bottom: 1.5rem; text-align: center; color: var(--primary) !important; }
+        .specs-grid { display: grid; gap: 1rem; margin-top: 1.5rem; }
+        .spec-item { background: rgba(255,255,255,0.05); padding: 1rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); }
+        
+        .reviews { background: var(--bg-light); }
+        .review-card { background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 1rem; border-left: 4px solid var(--primary); }
+        .stars { color: #f39c12; margin-bottom: 0.5rem; }
+
+        .combo-box { border: 2px solid var(--primary); border-radius: 12px; padding: 1.5rem; margin-bottom: 1.5rem; background: #fff; position: relative; }
+        .combo-badge { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: #d32f2f; color: #fff; font-size: 0.85rem; font-weight: 600; padding: 4px 12px; border-radius: 20px; }
+
+        .faq-item { margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 1rem; }
+        .faq-item h4 { font-family: 'Inter', sans-serif; font-size: 1.1rem; margin-bottom: 0.5rem; color: var(--primary); }
+
+        /* Form & Bump */
+        .form-section { background: var(--bg-dark); color: #fff; text-align: center; }
+        form { text-align: left; margin-top: 2rem; background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 12px; }
+        .form-group { margin-bottom: 1.5rem; }
+        label { display: block; margin-bottom: 0.5rem; font-weight: 500; color: var(--text-light); }
+        input[type="text"], input[type="tel"], select { width: 100%; padding: 0.8rem; border-radius: 6px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.9); font-family: 'Inter', sans-serif; font-size: 1rem; }
+
+        .order-bump { background: #fff8e1; border: 2px dashed #ffb300; padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem; color: var(--text-dark); }
+        .order-bump label { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; color: var(--text-dark); font-weight: normal; font-size: 0.95rem; }
+        .order-bump input[type="checkbox"] { margin-top: 5px; transform: scale(1.3); }
+        .order-bump-highlight { color: #d32f2f; font-weight: bold; }
+
+        .trust-badges { display: flex; justify-content: space-around; margin-top: 1.5rem; font-size: 0.85rem; color: rgba(255,255,255,0.8); text-align: center; }
+        .trust-badge-item { flex: 1; padding: 0 5px; }
+
+        footer { text-align: center; padding: 2rem; background: #2c1e16; color: rgba(255,255,255,0.7); font-size: 0.9rem; }
+        footer a { color: var(--primary); }
+
+        /* Floating elements */
+        .zalo-chat { position: fixed; bottom: 90px; left: 20px; width: 60px; height: 60px; background: #0068ff; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0, 104, 255, 0.4); z-index: 999; cursor: pointer; transition: transform 0.3s; }
+        .zalo-chat:hover { transform: scale(1.1); }
+        .zalo-chat img { width: 35px; height: 35px; }
+
+        /* Sales Popup */
+        .sales-popup { position: fixed; bottom: 90px; right: 20px; background: #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.15); border-left: 4px solid var(--primary); padding: 12px 15px; border-radius: 8px; font-size: 0.9rem; z-index: 1001; transform: translateX(150%); transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); display: flex; align-items: center; gap: 10px; max-width: 250px; color: var(--text-dark) !important;}
+        .sales-popup.show { transform: translateX(0); }
+        .sales-popup-icon { background: #e6f4ea; color: #2e7d32; border-radius: 50%; width: 35px; height: 35px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0;}
+        .sales-popup-time { display: block; font-size: 0.75rem; color: #777; margin-top: 2px;}
+
+        /* Sticky Bottom CTA */
+        .sticky-cta { position: fixed; bottom: 0; left: 0; width: 100%; background: #fff; padding: 10px 15px; box-shadow: 0 -4px 15px rgba(0,0,0,0.1); z-index: 1000; display: flex; justify-content: center; }
+        .sticky-cta .btn { width: 100%; max-width: 600px; animation: none; box-shadow: none; padding: 0.8rem; font-size: 1.1rem; }
+
+        .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+        @media screen and (max-width: 600px) {
+            .sales-popup { bottom: 85px; right: 10px; max-width: 230px; font-size: 0.8rem; }
+            .zalo-chat { bottom: 85px; left: 10px; width: 50px; height: 50px; }
+            .zalo-chat img { width: 30px; height: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <!-- 1. HERO SECTION -->
+    <section class="hero fade-in">
+        <h1>Thanh lọc không gian, thư giãn tâm hồn với Nhang Trầm nguyên bản</h1>
+        <span class="price">Chỉ 49.000đ</span>
+        <p>Mùi hương dịu nhẹ, 100% tự nhiên tốt cho sức khỏe. Hộp 60-65 cây, dùng thả ga cho không gian sống tĩnh lặng.</p>
+        
+        <div class="hero-img-wrapper">
+            <img src="images/hero.png" alt="Hộp nhang trầm Thủy Hương">
+        </div>
+
+        <a href="#orderForm" class="btn">MUA NGAY - TRẢI NGHIỆM HƯƠNG TRẦM</a>
+        <p class="scarcity">🔥 Ưu đãi dành cho 50 khách hàng đặt mua trong hôm nay!</p>
+
+        <!-- Countdown Timer -->
+        <div class="countdown">
+            <div class="countdown-item"><span id="hours">02</span><span class="countdown-label">GIỜ</span></div>
+            <div class="countdown-item"><span id="mins">45</span><span class="countdown-label">PHÚT</span></div>
+            <div class="countdown-item"><span id="secs">12</span><span class="countdown-label">GIÂY</span></div>
+        </div>
+    </section>
+
+    <!-- 2. PAIN POINTS -->
+    <section class="pain-points fade-in" style="background-color: var(--bg-light);">
+        <h2 style="margin-bottom: 1.5rem; text-align: center;">Bạn có đang mệt mỏi với...</h2>
+        <ul>
+            <li>❌ <div><strong>Nhang hóa chất cay mắt:</strong> Khói mù mịt gây đau đầu, choáng váng.</div></li>
+            <li>❌ <div><strong>Không gian ngột ngạt:</strong> Thiếu đi sự bình yên sau những giờ làm việc căng thẳng.</div></li>
+            <li>❌ <div><strong>Sợ nhang độc hại:</strong> Không an toàn cho sức khỏe người già và trẻ nhỏ.</div></li>
+            <li>❌ <div><strong>Giá trầm quá đắt đỏ:</strong> Mức giá trên thị trường khó tiếp cận để sử dụng hàng ngày.</div></li>
+        </ul>
+    </section>
+
+    <!-- 3. SOLUTION -->
+    <section class="solution dark-section fade-in">
+        <h2>Trầm Thủy Hương – Chi phí tối ưu</h2>
+        <p style="text-align: center; opacity: 0.9;">Mang đến cho bạn dòng nhang cam kết 100% từ bột trầm tự nhiên nguyên bản, không pha lẫn hóa chất.</p>
+        
+        <div class="hero-img-wrapper">
+             <img src="images/detail.png" alt="Khói trầm mảnh">
+        </div>
+
+        <div class="specs-grid">
+            <div class="spec-item"><strong>📦 Số lượng:</strong> 60-65 cây/hộp. Rất tiết kiệm.</div>
+            <div class="spec-item"><strong>🌿 Thành phần:</strong> Bột trầm tự nhiên & keo bời lời.</div>
+            <div class="spec-item"><strong>⏳ Thời gian cháy:</strong> ~40 phút/cây.</div>
+            <div class="spec-item"><strong>✨ Công dụng:</strong> Khử mùi, thư giãn, hỗ trợ thiền định và không gian thờ cúng.</div>
+        </div>
+    </section>
+
+    <!-- 4. SOCIAL PROOF -->
+    <section class="reviews fade-in">
+        <h2 style="text-align: center; margin-bottom: 2rem;">Hàng ngàn khách hàng đã hài lòng</h2>
+        <div class="hero-img-wrapper" style="box-shadow: none;">
+             <img src="images/lifestyle.png" alt="Không gian sử dụng nhang trầm">
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Hương thơm rất dễ chịu, mùi thanh chứ không bị nồng gắt nặc mùi như nhang ngoài chợ. Cả nhà mình ai cũng khen."</p>
+            <strong>- Chị Lan Anh (Hà Nội)</strong>
+        </div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Mình mua thử 1 hộp vì thấy rẻ 49k, không ngờ chất lượng lại tốt vậy. Cháy được khoảng 40 phút mà nhà thơm thoang cả buổi."</p>
+            <strong>- Anh Quốc Bảo (TP.HCM)</strong>
+        </div>
+    </section>
+
+    <!-- 5. UPSELL -->
+    <section class="fade-in" style="background: #fff;">
+        <h2 style="text-align: center; color: var(--primary); margin-bottom: 2rem;">ƯU ĐÃI ĐẶC BIỆT KHI MUA COMBO</h2>
+        
+        <div class="combo-box" style="border-color: #ddd;">
+            <h3>Gói Dùng Thử: 1 Hộp</h3>
+            <p style="margin-bottom: 0;">Giá: <strong>49.000đ</strong> (Phí ship 25k)</p>
+        </div>
+
+        <div class="combo-box">
+            <div class="combo-badge">🔥 BÁN CHẠY NHẤT</div>
+            <h3 style="color: var(--primary);">Combo 5 Hộp Tiết Kiệm</h3>
+            <p>Mua 5 hộp - <strong>TẶNG Freeship toàn quốc!</strong></p>
+            <h2 style="margin: 0.5rem 0;">245.000đ</h2>
+        </div>
+
+        <div class="combo-box" style="border-color: #ddd;">
+            <div class="combo-badge" style="background:#2c1e16;">VIP</div>
+            <h3>Combo 10 Hộp Trải Nghiệm</h3>
+            <p style="margin-bottom: 0;">Mua 10 hộp - Freeship + <strong>TẶNG KÈM 1 HỘP.</strong></p>
+        </div>
+        <a href="#orderForm" class="btn">CHỌN COMBO - ĐẶT HÀNG NGAY</a>
+    </section>
+
+    <!-- 6. FAQ -->
+    <section class="fade-in reviews">
+        <h2 style="text-align: center; margin-bottom: 2rem;">Câu Hỏi Thường Gặp Về Trầm Hương</h2>
+        <div class="faq-item">
+            <h4>1. Làm sao để phân biệt nhang trầm thật và nhang tẩm hóa chất?</h4>
+            <p>Nhang thật có màu nâu mộc tự nhiên của gỗ, cháy chậm và khói khẽ không làm cay mắt. Nhang tẩm hóa chất thường có màu vàng chóe, khói nhiều, mùi nồng và gây đau đầu.</p>
+        </div>
+        <div class="faq-item">
+            <h4>2. Mùi hương của trầm sẽ lưu lại trong không gian bao lâu?</h4>
+            <p>Sau khi cháy hết (~40 phút), hương trầm ngọt thanh và dịu ấm sẽ lưu lại từ 2 đến 4 giờ đồng hồ, giúp không gian tĩnh lặng và thanh sạch.</p>
+        </div>
+        <div class="faq-item">
+            <h4>3. Nhang trầm có kén mệnh hay tuổi không? Dùng có tác dụng phong thủy gì?</h4>
+            <p>Hoàn toàn <strong>phù hợp với mọi độ tuổi và bản mệnh</strong>. Việc thắp nhang thanh lọc không gian sống, xua tan âm khí và thu hút tài lộc.</p>
+        </div>
+    </section>
+
+    <!-- 7. FORM & BUMP -->
+    <section id="orderForm" class="form-section fade-in">
+        <h2 style="color: #fff !important;">ĐIỀN THÔNG TIN ĐẶT HÀNG</h2>
+        <p style="color: #fff !important;">Nhận ngay ưu đãi trước khi kết thúc</p>
+        
+        <form onsubmit="event.preventDefault(); alert('Đặt hàng thành công! Trầm Thủy Hương sẽ gọi lại xác nhận ngay.');">
+            <div class="form-group">
+                <label>Họ và tên của bạn:</label>
+                <input type="text" required placeholder="VD: Nguyễn Văn A">
+            </div>
+            <div class="form-group">
+                <label>Số điện thoại:</label>
+                <input type="tel" required placeholder="09xxxxxxx">
+            </div>
+            <div class="form-group">
+                <label>Địa chỉ nhận hàng chi tiết:</label>
+                <input type="text" required placeholder="Số nhà, đường, phường/xã, quận/huyện...">
+            </div>
+            <div class="form-group">
+                <label>Chọn lượng mua:</label>
+                <select>
+                    <option>Combo 5 Hộp (Freeship) - 245K</option>
+                    <option>Combo 10 Hộp (Tặng 1 + Freeship) - 490K</option>
+                    <option>Mua 1 Hộp (Phí ship 25K) - 49K</option>
+                </select>
+            </div>
+            
+            <!-- ORDER BUMP -->
+            <div class="order-bump">
+                <label style="color: var(--text-dark) !important;">
+                    <input type="checkbox">
+                    <span>
+                        <span class="order-bump-highlight">TÍCH VÀO ĐÂY:</span> Để nhận thêm 1 Lư Hương Mini chuyên đốt trầm. Giá thị trường 150K, nay <strong>chỉ còn +59K</strong>! (Chỉ áp dụng hôm nay).
+                    </span>
+                </label>
+            </div>
+
+            <button type="submit" class="btn">XÁC NHẬN ĐẶT HÀNG 🚀</button>
+            
+            <!-- TRUST BADGES -->
+            <div class="trust-badges">
+                <div class="trust-badge-item">
+                    <div style="font-size:1.5rem; margin-bottom:5px;">🔍</div>
+                    <span style="color: #e6dace !important;">Kiểm tra hàng rồi mới thanh toán</span>
+                </div>
+                <div class="trust-badge-item">
+                    <div style="font-size:1.5rem; margin-bottom:5px;">🌿</div>
+                    <span style="color: #e6dace !important;">Cam kết 100% tự nhiên, đền 200%</span>
+                </div>
+                <div class="trust-badge-item">
+                    <div style="font-size:1.5rem; margin-bottom:5px;">🚚</div>
+                    <span style="color: #e6dace !important;">Giao hàng tốc hành tận nơi</span>
+                </div>
+            </div>
+
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3 style="color: #fff; margin-bottom: 10px;">Trầm Thủy Hương</h3>
+        <p>Di Sản Trầm Việt - Gìn Giữ Bản Sắc</p>
+        <p>Hotline/Zalo: <strong>0707.388.884</strong></p>
+        <p>Website: <a href="https://tramthuyhuong.com">tramthuyhuong.com</a></p>
+        <br>
+        <p style="font-size: 0.8rem; opacity: 0.5;">© 2026 Bản quyền thuộc về Trầm Thủy Hương.</p>
+    </footer>
+
+</div>
+
+<!-- Zalo Float -->
+<a href="https://zalo.me/0707388884" target="_blank" class="zalo-chat">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Icon_of_Zalo.svg/2048px-Icon_of_Zalo.svg.png" alt="Zalo Chat">
+</a>
+
+<!-- Live Sales Popup -->
+<div class="sales-popup" id="salesPopup">
+    <div class="sales-popup-icon">✓</div>
+    <div>
+        <div id="salesPopupText" style="color: #2c1e16 !important;"><strong>Chị Ngọc (Hà Nội)</strong> vừa đặt Combo 5 hộp</div>
+        <span class="sales-popup-time" id="salesPopupTime">2 phút trước</span>
+    </div>
+</div>
+
+<!-- Sticky CTA MUA NGAY -->
+<div class="sticky-cta">
+    <a href="#orderForm" class="btn" style="box-shadow: 0 2px 10px rgba(196,108,59,0.3);">MUA NGAY - CHỈ 49.000Đ</a>
+</div>
+
+<!-- Scripts -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Scroll Fade-in Animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Countdown Timer Logic
+        let timeInSecs = 2 * 3600 + 45 * 60 + 12; // 2h 45m 12s
+        setInterval(() => {
+            timeInSecs--;
+            if(timeInSecs < 0) timeInSecs = 0;
+            let h = Math.floor(timeInSecs / 3600);
+            let m = Math.floor((timeInSecs % 3600) / 60);
+            let s = timeInSecs % 60;
+            
+            document.getElementById('hours').innerText = h.toString().padStart(2, '0');
+            document.getElementById('mins').innerText = m.toString().padStart(2, '0');
+            document.getElementById('secs').innerText = s.toString().padStart(2, '0');
+        }, 1000);
+
+        // Sales Popup Logic
+        const names = ["Chị Ngọc (Hà Nội)", "Anh Hiếu (TP.HCM)", "Chị Lan (Đà Nẵng)", "Cô Hạnh (Bình Dương)", "Anh Bảo (Hải Phòng)", "Chị Thảo (Đồng Nai)"];
+        const actions = ["vừa đặt Combo 5 hộp", "vừa mua Gói Dùng Thử", "vừa chốt Combo 10 hộp", "vừa đặt Combo 5 hộp Freeship"];
+        const times = ["1 phút trước", "2 phút trước", "Vài giây trước", "5 phút trước", "Ngay tức thì"];
+
+        setTimeout(() => { // Initial delay
+            setInterval(() => {
+                const popup = document.getElementById('salesPopup');
+                const txt = document.getElementById('salesPopupText');
+                const timeStr = document.getElementById('salesPopupTime');
+                
+                txt.innerHTML = `<strong style="color: #2c1e16 !important;">${names[Math.floor(Math.random()*names.length)]}</strong> ${actions[Math.floor(Math.random()*actions.length)]}`;
+                timeStr.innerText = times[Math.floor(Math.random()*times.length)];
+                
+                popup.classList.add('show');
+                
+                setTimeout(() => {
+                    popup.classList.remove('show');
+                }, 4000); // Hide after 4s
+            }, 10000); // Trigger every 10s
+        }, 2000);
+    });
+</script>
+
+</body>
+</html>
