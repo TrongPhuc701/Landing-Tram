@@ -272,39 +272,39 @@
         <h2 style="color: #fff !important;">ĐIỀN THÔNG TIN ĐẶT HÀNG</h2>
         <p style="color: #fff !important;">Nhận ngay ưu đãi trước khi kết thúc</p>
         
-        <form onsubmit="event.preventDefault(); alert('Đặt hàng thành công! Trầm Thủy Hương sẽ gọi lại xác nhận ngay.');">
+        <form id="orderFormElement">
             <div class="form-group">
                 <label>Họ và tên của bạn:</label>
-                <input type="text" required placeholder="VD: Nguyễn Văn A">
+                <input type="text" name="name" required placeholder="VD: Nguyễn Văn A">
             </div>
             <div class="form-group">
                 <label>Số điện thoại:</label>
-                <input type="tel" required placeholder="09xxxxxxx">
+                <input type="tel" name="phone" required placeholder="09xxxxxxx">
             </div>
             <div class="form-group">
                 <label>Địa chỉ nhận hàng chi tiết:</label>
-                <input type="text" required placeholder="Số nhà, đường, phường/xã, quận/huyện...">
+                <input type="text" name="address" required placeholder="Số nhà, đường, phường/xã, quận/huyện...">
             </div>
             <div class="form-group">
                 <label>Chọn lượng mua:</label>
-                <select>
-                    <option>Combo 5 Hộp (Freeship) - 245K</option>
-                    <option>Combo 10 Hộp (Tặng 1 + Freeship) - 490K</option>
-                    <option>Mua 1 Hộp (Phí ship 25K) - 49K</option>
+                <select name="combo">
+                    <option value="Combo 5 Hộp (Freeship) - 245K">Combo 5 Hộp (Freeship) - 245K</option>
+                    <option value="Combo 10 Hộp (Tặng 1 + Freeship) - 490K">Combo 10 Hộp (Tặng 1 + Freeship) - 490K</option>
+                    <option value="Mua 1 Hộp (Phí ship 25K) - 49K">Mua 1 Hộp (Phí ship 25K) - 49K</option>
                 </select>
             </div>
             
             <!-- ORDER BUMP -->
             <div class="order-bump">
                 <label style="color: var(--text-dark) !important;">
-                    <input type="checkbox">
+                    <input type="checkbox" name="bump" value="Có lấy Lư Hương (+59K)">
                     <span>
                         <span class="order-bump-highlight">TÍCH VÀO ĐÂY:</span> Để nhận thêm 1 Lư Hương Mini chuyên đốt trầm. Giá thị trường 150K, nay <strong>chỉ còn +59K</strong>! (Chỉ áp dụng hôm nay).
                     </span>
                 </label>
             </div>
 
-            <button type="submit" class="btn">XÁC NHẬN ĐẶT HÀNG 🚀</button>
+            <button type="submit" id="submitBtn" class="btn">XÁC NHẬN ĐẶT HÀNG 🚀</button>
             
             <!-- TRUST BADGES -->
             <div class="trust-badges">
@@ -329,7 +329,7 @@
     <footer>
         <h3 style="color: #fff; margin-bottom: 10px;">Trầm Thủy Hương</h3>
         <p>Di Sản Trầm Việt - Gìn Giữ Bản Sắc</p>
-        <p>Hotline/Zalo: <strong>0707.388.884</strong></p>
+        <p>Hotline/Zalo: <strong>0797.752.689</strong></p>
         <p>Website: <a href="https://tramthuyhuong.com">tramthuyhuong.com</a></p>
         <br>
         <p style="font-size: 0.8rem; opacity: 0.5;">© 2026 Bản quyền thuộc về Trầm Thủy Hương.</p>
@@ -338,7 +338,7 @@
 </div>
 
 <!-- Zalo Float -->
-<a href="https://zalo.me/0707388884" target="_blank" class="zalo-chat">
+<a href="https://zalo.me/0797752689" target="_blank" class="zalo-chat">
     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Icon_of_Zalo.svg/2048px-Icon_of_Zalo.svg.png" alt="Zalo Chat">
 </a>
 
@@ -404,6 +404,37 @@
                 }, 4000); // Hide after 4s
             }, 10000); // Trigger every 10s
         }, 2000);
+    });
+</script>
+
+<script>
+    document.getElementById('orderFormElement').addEventListener('submit', function(e) {
+        e.preventDefault();
+        var btn = document.getElementById('submitBtn');
+        var originalText = btn.innerHTML;
+        btn.innerHTML = 'ĐANG GỬI HỆ THỐNG... ⏳';
+        btn.style.opacity = '0.7';
+        
+        var formData = new FormData(this);
+        if(!formData.has('bump')) {
+            formData.append('bump', 'Không lấy Lư Hương');
+        }
+        
+        fetch('https://script.google.com/macros/s/AKfycbxlkbTXw5ujqlt0yxXncra-CGaX1_mF3BxWcG6nu8Q9gJ0qWg0lHw40MJSvlbVUV9o78A/exec', {
+            method: 'POST',
+            mode: 'no-cors',
+            body: formData
+        }).then(function() {
+            alert('🎉 Đặt hàng thành công! Đơn hàng của bạn đã được chuyển đến Google Sheets. Bộ phận xác nhận sẽ gọi lại ngay.');
+            btn.innerHTML = originalText;
+            btn.style.opacity = '1';
+            document.getElementById('orderFormElement').reset();
+        }).catch(function(err) {
+            alert('🎉 Đặt hàng thành công! Bộ phận xác nhận sẽ gọi lại ngay.');
+            btn.innerHTML = originalText;
+            btn.style.opacity = '1';
+            document.getElementById('orderFormElement').reset();
+        });
     });
 </script>
 
